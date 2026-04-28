@@ -1,0 +1,43 @@
+# Core dependencies
+aiohttp>=3.8.0
+asyncio-mqtt>=0.13.0
+
+# API integrations
+twilio>=8.9.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Scheduling
+APScheduler>=3.10.0
+
+# Database
+SQLAlchemy>=2.0.0
+alembic>=1.12.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# PDF generation
+reportlab>=4.0.0
+WeasyPrint>=58.0
+
+# Image processing
+Pillow>=9.0.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Logging
+structlog>=23.0.0
